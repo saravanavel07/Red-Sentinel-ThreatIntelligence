@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-  <title id="title">RedSentinel animated particle network</title>
-  <desc id="desc">A dark security operations visualization with softly glowing red particles drifting through a connected network. Decorative animation only, not live telemetry.</desc>
+  <title id="title">RedSentinel 3D animated particle network</title>
+  <desc id="desc">A dark security operations visualization with an isometric holographic platform and softly glowing red particles drifting through a connected network. Decorative animation only, not live telemetry.</desc>
   <defs>
     <radialGradient id="bg" cx="50%" cy="40%" r="85%"><stop offset="0" stop-color="#17121a"/><stop offset="1" stop-color="#090B10"/></radialGradient>
     <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff334f" stop-opacity=".32"/><stop offset="1" stop-color="#8590a3" stop-opacity=".08"/></linearGradient>
@@ -19,6 +19,20 @@
   </defs>
   <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
   <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+  <g>
+    <path d="M600 168 948 254 600 340 252 254Z" fill="#15121a" fill-opacity=".8" stroke="#ff334f" stroke-opacity=".3" stroke-width="1.5"/>
+    <path d="M252 254 600 340 600 370 252 284Z" fill="#11121a" stroke="#ff334f" stroke-opacity=".23"/>
+    <path d="M600 340 948 254 948 284 600 370Z" fill="#17121a" stroke="#ff334f" stroke-opacity=".35"/>
+    <g fill="none" stroke="#ff5268" stroke-opacity=".16" stroke-width="1">
+      <path d="M339 276 600 212 861 276"/>
+      <path d="M426 297 600 254 774 297"/>
+      <path d="M513 319 600 297 687 319"/>
+      <path d="M339 232 687 319"/>
+      <path d="M426 211 774 297"/>
+      <path d="M513 190 861 276"/>
+    </g>
+    <path d="M252 254 600 340 948 254" fill="none" stroke="#ff5268" stroke-opacity=".48" stroke-width="2"/>
+  </g>
   <g fill="none" stroke="url(#line)" stroke-width="1.5">
     <path d="M90 100 230 175 360 95 510 155 655 85 810 160 950 90 1100 155"/><path d="M90 300 230 175 350 325 510 155 635 310 810 160 940 315 1100 155"/><path d="M90 100 110 230 90 300M360 95 350 215 350 325M655 85 635 205 635 310M950 90 940 210 940 315"/>
   </g>
