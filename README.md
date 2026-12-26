@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="src/assets/logo.svg" alt="RedSentinel original logo" width="150" />
+  <img src="src/assets/logo.svg" alt="RedSentinel original logo" width="240" />
 
   # RedSentinel
 
@@ -14,6 +14,8 @@
     <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-Services-3776AB?style=for-the-badge&logo=python&logoColor=white"></a>
     <a href="https://vite.dev/"><img alt="Vite" src="https://img.shields.io/badge/Vite-Build-646CFF?style=for-the-badge&logo=vite&logoColor=white"></a>
   </p>
+
+  <img src="docs/particle-network.svg" alt="Animated RedSentinel threat-intelligence particle network" width="100%" />
 </div>
 
 ---
@@ -68,12 +70,12 @@ The repository contains a frontend at the root and a Python platform under `RedS
 | Data layer | Django ORM; SQLite/PostgreSQL are described in the Python platform documentation |
 
 <div align="center">
-  <a href="https://react.dev/"><img alt="React" height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"></a>&nbsp;&nbsp;
-  <a href="https://www.typescriptlang.org/"><img alt="TypeScript" height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"></a>&nbsp;&nbsp;
-  <a href="https://vite.dev/"><img alt="Vite" height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg"></a>&nbsp;&nbsp;
-  <a href="https://www.python.org/"><img alt="Python" height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"></a>&nbsp;&nbsp;
-  <a href="https://www.djangoproject.com/"><img alt="Django" height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg"></a>&nbsp;&nbsp;
-  <a href="https://flask.palletsprojects.com/"><img alt="Flask" height="58" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg"></a>
+  <a href="https://react.dev/"><img alt="React" height="82" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"></a>&nbsp;&nbsp;
+  <a href="https://www.typescriptlang.org/"><img alt="TypeScript" height="82" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"></a>&nbsp;&nbsp;
+  <a href="https://vite.dev/"><img alt="Vite" height="82" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg"></a>&nbsp;&nbsp;
+  <a href="https://www.python.org/"><img alt="Python" height="82" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"></a>&nbsp;&nbsp;
+  <a href="https://www.djangoproject.com/"><img alt="Django" height="82" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg"></a>&nbsp;&nbsp;
+  <a href="https://flask.palletsprojects.com/"><img alt="Flask" height="82" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg"></a>
 </div>
 
 ## 🚀 Getting started
